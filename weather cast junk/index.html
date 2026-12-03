@@ -7,31 +7,70 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 style="text-align: center;" >oru prognozes</h1>
+    <div class="container">
 
-    <div style="padding: 1rem; text-align: center;">
-        <input type="text" name="" id="" style="padding: 0.5rem; border: 1px solid black;" placeholder="iveskite miesto pavadinima">
-        <button style="padding: 0.5rem; background-color: rgb(0, 201, 0); border: 0px; border-radius: 3px;">prideti miesta</button>
+        <header>
+            <h1>☁ Lithuania Weather</h1>
+        </header>
+
+
+        <div class="add-form-row">
+            <div class="form-group">
+                <label for="customCityName">City / Town Name *</label>
+                <input type="text" id="customCityName" class="form-control" placeholder="e.g. Palanga" maxlength="28">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit" id="btn-submit">+ Add City</button>
+            </div>
+        </div>
+
+
+        <div class="section-header">
+            <h2>Major &amp; Saved Cities</h2>
+        </div>
+        <div class="forecastContainerRr">
+            <!-- 1st container -->
+            <div class="weather-container" id="weather-container"></div>
+            
+            <!-- 2nd container -->
+            <div class="forecasts">
+                <div class="selected">
+
+                <div class="selected-top">
+                    <div>
+                        <div id="cityTitle"></div>
+                        <div class="selected-temp" id="temperature"></div>
+                        <div id="condition"></div>
+                    </div>
+
+                    <div class="selected-icon" id="weatherIcon"></div>
+                </div>
+
+                <div class="selected-details">
+                    <span id="feels"></span>
+                    <span id="humidity"></span>
+                    <span id="wind"></span>
+                </div>
+
+            </div>
+
+            <!-- Weekday selection -->
+            <!-- <div class="weekday-header">
+                <h2>Select a day</h2>
+                <div class="weekdays" id="weekdays"></div>
+            </div> -->
+
+            <!-- Hourly forecast -->
+            <div class="hourly-header">
+                <h2>Hourly forecast</h2>
+                <span id="selectedDay"></span>
+            </div>
+
+            <div id="hourlyForecast" class="hourly"></div>
+            </div>
+        </div>
     </div>
-
-    <div style="padding: 1rem; text-align: center;">
-        <label for="">dude</label>
-        <select name="" id="">
-            <option value="">ok</option>
-        </select>
-    </div>
-
-    <h2 style="text-align: center;" >pagrindiniai miestai</h2>
-
-    <div class="weather-container" id="weather-container">
-        <!-- <button class="weather-card" onclick="selectCard(this)">
-            <span class="city">Vilnius</span>
-            <span>Temperatūra: -0.8°C</span>
-            <span>Jutiminė temperatūra: -3.4°C</span>
-            <span class="conditions">Oro sąlygos: <span class="cloud">☁</span></span>
-        </button> -->
-    </div>
-
 
     <script src="main.js"></script>
 </div>
